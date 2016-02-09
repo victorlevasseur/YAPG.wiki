@@ -2,12 +2,14 @@
 YAPG currently requires those libraries :
 
  - SFML (>= 2.3 and < 3.x)
- - entityx (= 1.2.0), *provided in libs/entityx directory*
+ - entityx (= 1.2.0), *source code provided in libs/entityx directory*
  - Lua (>= 5.2)
  - boost system and filesystem (>= 1.58.0)
 
-It also requires a C++14-compliant compiler. Note that the game is officially
-built with **GCC 5.3 on Linux** and **TDM-GCC (MinGW) 5.1** on Windows.
+It also requires a **C++14-compliant compiler** and **CMake**.
+
+Note that the game is officially built with **GCC 5.3 on Linux**
+and **TDM-GCC (MinGW) 5.1** on Windows.
 
 # How to build ?
 *This guide considers you're using GCC on Linux.*
