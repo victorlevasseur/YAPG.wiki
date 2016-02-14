@@ -3,6 +3,7 @@ YAPG currently requires those libraries :
 
  - SFML (>= 2.3 and < 3.x)
  - entityx (= 1.2.0), *source code provided in libs/entityx directory*
+ - SimplGUI, *source code provided in libs/SimplGUI*
  - Lua (>= 5.2)
  - boost system and filesystem (>= 1.58.0)
 
@@ -21,9 +22,20 @@ Entityx is provided in this repository in the ```libs/entityx``` folder.
 
 ```sh
 cd libs/entityx
-mkdir build
-cd build
+mkdir bin
+cd bin
 cmake .. -G "YourGenerator" BUILD_SHARED=0
+make
+```
+
+## Build SimplGUI
+SimplGUI is provided in this repository in the ```libs/SimplGUI``` folder.
+
+```sh
+cd libs/SimplGUI
+mkdir bin
+cd bin
+cmake .. -G "YourGenerator"
 make
 ```
 
