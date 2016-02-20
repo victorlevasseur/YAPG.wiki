@@ -75,7 +75,7 @@ SFGUI is provided in this repository in the ```libs/SFGUI``` folder.
 cd libs/SFGUI
 mkdir bin
 cd bin
-cmake .. -G "YourGenerator" #You all need to set the paths to SFML (as in the game build conf itself)
+cmake .. -G "YourGenerator" #You also need to set the paths to SFML (as in the game build conf itself)
 make
 ```
 
