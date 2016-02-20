@@ -3,7 +3,7 @@ YAPG currently requires those libraries :
 
  - SFML (>= 2.3 and < 3.x)
  - entityx (= 1.2.0), *source code provided in libs/entityx directory*
- - SimplGUI, *source code provided in libs/SimplGUI*
+ - SFGUI, *source code provided in libs/SFGUI*
  - Lua (>= 5.2)
  - boost system and filesystem (>= 1.58.0)
 
@@ -25,17 +25,6 @@ cd libs/entityx
 mkdir bin
 cd bin
 cmake .. -G "YourGenerator" BUILD_SHARED=0
-make
-```
-
-## Build SimplGUI
-SimplGUI is provided in this repository in the ```libs/SimplGUI``` folder.
-
-```sh
-cd libs/SimplGUI
-mkdir bin
-cd bin
-cmake .. -G "YourGenerator"
 make
 ```
 
@@ -79,6 +68,17 @@ that the version you've downloaded is built for your OS and architecture (x86 or
 x86_64) and contains the lua header and the lua library (```.dll```/```.so```).
 Extract it in the ```libs/Lua``` folder.
 
+## Build SFGUI
+SFGUI is provided in this repository in the ```libs/SFGUI``` folder.
+
+```sh
+cd libs/SFGUI
+mkdir bin
+cd bin
+cmake .. -G "YourGenerator" #You all need to set the paths to SFML (as in the game build conf itself)
+make
+```
+
 ## Build the game
 Now, return to the project root directory and do:
 
@@ -102,6 +102,8 @@ Here are the path you must fill to build the game in Release mode:
  - ```SFML_XXX_LIBRARY_DYNAMIC_RELEASE``` => to the corresponding SFML shared
    library (XXX is AUDIO, GRAPHICS, SYSTEM, WINDOW)
  - ```SFML_INCLUDE_DIR``` => to the ```include``` directory of SFML
+ - ```SFGUI_LIBRARY_DYNAMIC_RELEASE``` => to the corresponding SFGUI shared library
+ - ```SFGUI_INCLUDE_DIR``` => to the ```include``` directory of SFGUI
 
 Execute the command again with these parameters (or click on "Configure", then
 "Generate" in CMake GUI).
@@ -120,13 +122,4 @@ the ```release``` directory inside the YAPG root directory.
 Copy if needed the ```.dll```/```.so``` file into the ```release``` directory.
 
 On Windows, just launch the ```yapg-game.exe``` file and on Linux, launch
-the ```./yapg-game``` file.
-
-On Linux, if you manually built the libraries (SFML, Boost and Lua), you may
-need to execute this command before launching the game:
-
-```sh
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:.
-```
-
-(To tell Linux to search for some shared libraries in the executable folder).
+the ```LD_LIBRARY_PATH=$LD_LIBRARY_PATH:. ./yapg-game``` file (so that the SFGUI shared library will be detected in the game's folder).
