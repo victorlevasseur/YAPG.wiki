@@ -6,6 +6,7 @@ YAPG currently requires those libraries :
  - SFGUI, *source code provided in libs/SFGUI*
  - Lua (>= 5.2)
  - boost system and filesystem (>= 1.58.0)
+ - GTK3 (on Linux only)
 
 It also requires a **C++14-compliant compiler** and **CMake**.
 
