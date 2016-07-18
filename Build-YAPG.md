@@ -3,7 +3,6 @@ YAPG currently requires those libraries :
 
  - SFML (>= 2.3 and < 3.x)
  - entityx (= 1.2.0), *source code provided in libs/entityx directory*
- - SFGUI, *source code provided in libs/SFGUI*
  - Lua (>= 5.2)
  - boost system and filesystem (>= 1.58.0)
  - GTK3 (on Linux only)
@@ -77,17 +76,6 @@ that the version you've downloaded is built for your OS and architecture (x86 or
 x86_64) and contains the lua header and the lua library (```.dll```/```.so```).
 Extract it in the ```libs/Lua``` folder.
 
-## Build SFGUI
-SFGUI is provided in this repository in the ```libs/SFGUI``` folder.
-
-```sh
-cd libs/SFGUI
-mkdir bin
-cd bin
-cmake .. -G "YourGenerator" #You also need to set the paths to SFML (as in the game build conf itself)
-make
-```
-
 ## Build the game
 Now, return to the project root directory and do:
 
@@ -111,8 +99,6 @@ Here are the path you must fill to build the game in Release mode:
  - ```SFML_XXX_LIBRARY_DYNAMIC_RELEASE``` => to the corresponding SFML shared
    library (XXX is AUDIO, GRAPHICS, SYSTEM, WINDOW)
  - ```SFML_INCLUDE_DIR``` => to the ```include``` directory of SFML
- - ```SFGUI_LIBRARY_DYNAMIC_RELEASE``` => to the corresponding SFGUI shared library
- - ```SFGUI_INCLUDE_DIR``` => to the ```include``` directory of SFGUI
 
 Execute the command again with these parameters (or click on "Configure", then
 "Generate" in CMake GUI).
