@@ -117,4 +117,4 @@ the ```release``` directory inside the YAPG root directory.
 Copy if needed the ```.dll```/```.so``` file into the ```release``` directory.
 
 On Windows, just launch the ```yapg-game.exe``` file and on Linux, launch
-the ```LD_LIBRARY_PATH=$LD_LIBRARY_PATH:. ./yapg-game``` file (so that the SFGUI shared library will be detected in the game's folder).
+the ```LD_LIBRARY_PATH=$LD_LIBRARY_PATH:. ./yapg-game``` file.
