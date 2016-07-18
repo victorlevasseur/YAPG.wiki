@@ -18,6 +18,14 @@ and **TDM-GCC (MinGW) 5.1** on Windows.
 In the next sections, ```"YourGenerator"``` can be replaced by ```"Makefiles"```
 on Linux with GCC and ```"MinGW Makefiles"``` on Windows with TDM-GCC/MinGW.
 
+## Clone the repository
+
+Clone the reposity using this command (the repository contains one submodule for the resources) : 
+
+```
+git clone --recursive https://github.com/victorlevasseur/YAPG.git
+```
+
 ## Build entityx
 Entityx is provided in this repository in the ```libs/entityx``` folder.
 
